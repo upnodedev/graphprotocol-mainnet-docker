@@ -132,6 +132,7 @@ services:
       INDEXER_AGENT_GAS_PRICE_MAX: ${INDEXER_AGENT_GAS_PRICE_MAX:-5000}
       INDEXER_AGENT_SUBGRAPH_MAX_BLOCK_DISTANCE: 1000
       INDEXER_AGENT_TAP_SUBGRAPH_ENDPOINT: ${NETWORK_ESCROW_ENDPOINT:-https://api.thegraph.com/subgraphs/name/graphprotocol/tap-escrow-subgraph}
+      INDEXER_AGENT_PAYMENTS_DESTINATION: ${INDEXER_AGENT_PAYMENTS_DESTINATION}
     networks:
       - monitor-net
     extra_hosts:
